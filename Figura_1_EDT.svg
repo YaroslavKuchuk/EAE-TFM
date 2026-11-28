@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 1200 1000">
+<rect width="1200" height="1000" fill="#ffffff"/>
+<g stroke="#000000" stroke-width="2.5" fill="none"><path d="M 390 500 H 445 M 445 70 V 930"/>
+<path d="M445 70 H490"/>
+<path d="M445 156 H490"/>
+<path d="M445 242 H490"/>
+<path d="M445 328 H490"/>
+<path d="M445 414 H490"/>
+<path d="M445 500 H490"/>
+<path d="M445 586 H490"/>
+<path d="M445 672 H490"/>
+<path d="M445 758 H490"/>
+<path d="M445 844 H490"/>
+<path d="M445 930 H490"/>
+</g>
+<rect x="20" y="430" width="370" height="140" rx="5" fill="#000000"/>
+<text x="205.0" y="479.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.0 Creación y puesta</text>
+<text x="205.0" y="508.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">en funcionamiento</text>
+<text x="205.0" y="537.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">de la Agencia Digital</text>
+<rect x="490" y="35" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="78.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.1 Dirección y gestión del proyecto</text>
+<rect x="490" y="121" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="149.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.2 Modelo de negocio, modelo operativo</text>
+<text x="835.0" y="178.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">y planificación de la implantación</text>
+<rect x="490" y="207" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="235.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.3 Constitución legal, administrativa</text>
+<text x="835.0" y="264.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">y financiera</text>
+<rect x="490" y="293" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="336.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.4 Organización y equipo</text>
+<rect x="490" y="379" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="407.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.5 Catálogo de servicios y modelo</text>
+<text x="835.0" y="436.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">de prestación de servicios</text>
+<rect x="490" y="465" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="508.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.6 Plataforma tecnológica</text>
+<rect x="490" y="551" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="594.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.7 Procesos, calidad y gobierno</text>
+<rect x="490" y="637" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="680.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.8 Capacidades comerciales y de marketing</text>
+<rect x="490" y="723" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="766.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.9 Proyectos piloto</text>
+<rect x="490" y="809" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="852.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.10 Validación y transición a operaciones</text>
+<rect x="490" y="895" width="690" height="70" rx="5" fill="#000000"/>
+<text x="835.0" y="938.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#ffffff">1.11 Cierre del proyecto</text>
+</svg>
