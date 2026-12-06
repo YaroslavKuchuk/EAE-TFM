@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="264" viewBox="0 0 768 264">
+<g fill="none" stroke="#777" stroke-opacity=".25" stroke-width="1"><path d="M80 77H726 M80 124H726 M80 172H726"/></g>
+<path d="M80 29V219H726" fill="none" stroke="#999" stroke-width="1.5"/>
+<path d="M80 206L712 155" fill="none" stroke="#999da2" stroke-width="3.5" stroke-dasharray="9 5"/>
+<path d="M80 206C280 200 470 153 712 42" fill="none" stroke="#287C9C" stroke-width="4"/>
+<g font-family="Arial, sans-serif" font-size="15" fill="#000000"><text x="400" y="252" text-anchor="middle">Desarrollo del negocio</text><text transform="translate(39 124) rotate(-90)" text-anchor="middle">Capacidad operativa</text><text x="712" y="145" text-anchor="end">Profesional independiente</text><text x="712" y="31" text-anchor="end" font-weight="bold" font-size="16" fill="#000000">Agencia digital</text></g>
+</svg>
